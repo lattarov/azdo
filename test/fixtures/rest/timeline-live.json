@@ -1,0 +1,95 @@
+{
+  "id": "d0",
+  "changeId": 9,
+  "url": "",
+  "records": [
+    {
+      "id": "t2",
+      "parentId": "j1",
+      "type": "Task",
+      "name": "Run tests",
+      "order": 2,
+      "state": "inProgress",
+      "result": null,
+      "errorCount": 0,
+      "warningCount": 0,
+      "startTime": "2026-12-12T18:00:05Z",
+      "finishTime": null,
+      "log": null
+    },
+    {
+      "id": "t1",
+      "parentId": "j1",
+      "type": "Task",
+      "name": "Checkout",
+      "order": 1,
+      "state": "completed",
+      "result": "succeeded",
+      "errorCount": 0,
+      "warningCount": 0,
+      "startTime": "2026-12-12T18:00:05Z",
+      "finishTime": "2026-12-12T18:02:35Z",
+      "log": {
+        "id": 5,
+        "type": "Container",
+        "url": "https://dev.azure.com/contoso/0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01/_apis/build/builds/345/logs/5"
+      }
+    },
+    {
+      "id": "j1",
+      "parentId": "p1",
+      "type": "Job",
+      "name": "Linux",
+      "order": 1,
+      "state": "inProgress",
+      "result": null,
+      "errorCount": 0,
+      "warningCount": 0,
+      "startTime": "2026-12-12T18:00:05Z",
+      "finishTime": null,
+      "log": null
+    },
+    {
+      "id": "p1",
+      "parentId": "s1",
+      "type": "Phase",
+      "name": "Build job",
+      "order": 1,
+      "state": "inProgress",
+      "result": null,
+      "errorCount": 0,
+      "warningCount": 0,
+      "startTime": "2026-12-12T18:00:05Z",
+      "finishTime": null,
+      "log": null
+    },
+    {
+      "id": "s2",
+      "parentId": null,
+      "type": "Stage",
+      "name": "Deploy",
+      "order": 2,
+      "state": "pending",
+      "result": null,
+      "errorCount": 0,
+      "warningCount": 0,
+      "startTime": null,
+      "finishTime": null,
+      "log": null
+    },
+    {
+      "id": "s1",
+      "parentId": null,
+      "type": "Stage",
+      "name": "Build",
+      "order": 1,
+      "state": "inProgress",
+      "result": null,
+      "errorCount": 0,
+      "warningCount": 0,
+      "startTime": "2026-12-12T18:00:05Z",
+      "finishTime": null,
+      "log": null
+    }
+  ]
+}

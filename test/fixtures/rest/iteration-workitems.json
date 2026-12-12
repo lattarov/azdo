@@ -1,0 +1,29 @@
+{
+  "workItemRelations": [
+    {
+      "rel": null,
+      "source": null,
+      "target": {
+        "id": 101,
+        "url": ""
+      }
+    },
+    {
+      "rel": "System.LinkTypes.Hierarchy-Forward",
+      "source": {
+        "id": 101,
+        "url": ""
+      },
+      "target": {
+        "id": 102,
+        "url": ""
+      }
+    }
+  ],
+  "url": "",
+  "_links": {
+    "self": {
+      "href": ""
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "count": 2,
+  "value": [
+    {
+      "name": "refs/heads/feature/card",
+      "objectId": "1a2b3c4d5e6f708192a3b4c5d6e7f80910111213",
+      "creator": {
+        "displayName": "Ana Silva",
+        "uniqueName": "ana@contoso.example",
+        "id": "a0000000-0000-0000-0000-000000000001",
+        "url": "https://dev.azure.com/contoso/_apis/Identities/1"
+      },
+      "url": ""
+    },
+    {
+      "name": "refs/heads/main",
+      "objectId": "9f1c2d3e4b5a69788796a5b4c3d2e1f001122334",
+      "creator": {
+        "displayName": "Ben Okafor",
+        "uniqueName": "ben@contoso.example",
+        "id": "b0000000-0000-0000-0000-000000000002",
+        "url": "https://dev.azure.com/contoso/_apis/Identities/2"
+      },
+      "url": ""
+    }
+  ]
+}

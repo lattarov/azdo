@@ -1,0 +1,29 @@
+name: test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        emacs: ['29.4', '30.2', '31.1']
+    env:
+      DEPS: elpa
+      AZDO_CORE_DIR: azdo-core
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: lattarov/azdo-core
+          path: azdo-core
+      - uses: purcell/setup-emacs@master
+        with:
+          version: ${{ matrix.emacs }}
+      - run: make test
+      - run: make compile
+      - if: matrix.emacs == '31.1'
+        run: make checkdoc

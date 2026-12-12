@@ -1,0 +1,51 @@
+{
+  "count": 1,
+  "value": [
+    {
+      "repository": {
+        "id": "c3b1f0aa-1d52-4d0e-8a77-6f2b9e5c4d10",
+        "name": "pay api",
+        "url": "",
+        "project": {
+          "id": "0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01",
+          "name": "Payments",
+          "url": "https://dev.azure.com/contoso/_apis/projects/0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01",
+          "state": "wellFormed"
+        }
+      },
+      "pullRequestId": 42,
+      "codeReviewId": 42,
+      "status": "active",
+      "createdBy": {
+        "displayName": "Ana Silva",
+        "uniqueName": "ana@contoso.example",
+        "id": "a0000000-0000-0000-0000-000000000001",
+        "url": "https://dev.azure.com/contoso/_apis/Identities/1"
+      },
+      "creationDate": "2026-12-11T12:00:00.5Z",
+      "title": "Add card payments",
+      "description": "Adds the form\n\nand its tests",
+      "sourceRefName": "refs/heads/feature/card",
+      "targetRefName": "refs/heads/main",
+      "mergeStatus": "succeeded",
+      "isDraft": true,
+      "reviewers": [
+        {
+          "displayName": "Ben Okafor",
+          "uniqueName": "ben@contoso.example",
+          "id": "b0000000-0000-0000-0000-000000000002",
+          "url": "https://dev.azure.com/contoso/_apis/Identities/2",
+          "vote": 10
+        },
+        {
+          "displayName": "Ana Silva",
+          "uniqueName": "ana@contoso.example",
+          "id": "a0000000-0000-0000-0000-000000000001",
+          "url": "https://dev.azure.com/contoso/_apis/Identities/1",
+          "vote": -5
+        }
+      ],
+      "url": ""
+    }
+  ]
+}

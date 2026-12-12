@@ -1,0 +1,25 @@
+{
+  "continuationToken": null,
+  "value": [
+    {
+      "description": "Payment services",
+      "id": "0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01",
+      "lastUpdateTime": "2026-11-02T09:14:07.12Z",
+      "name": "Payments",
+      "revision": 412,
+      "state": "wellFormed",
+      "url": "https://dev.azure.com/contoso/_apis/projects/0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01",
+      "visibility": "private"
+    },
+    {
+      "description": null,
+      "id": "7d2e9b40-6a1f-4f0d-8c55-91b2e4f6a3c2",
+      "lastUpdateTime": "2026-10-21T16:40:51.3Z",
+      "name": "Platform",
+      "revision": 388,
+      "state": "wellFormed",
+      "url": "https://dev.azure.com/contoso/_apis/projects/7d2e9b40-6a1f-4f0d-8c55-91b2e4f6a3c2",
+      "visibility": "private"
+    }
+  ]
+}

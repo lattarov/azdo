@@ -1,0 +1,24 @@
+{
+  "count": 2,
+  "value": [
+    {
+      "id": "0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01",
+      "name": "Payments",
+      "url": "https://dev.azure.com/contoso/_apis/projects/0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01",
+      "state": "wellFormed",
+      "description": "Payment services",
+      "revision": 412,
+      "visibility": "private",
+      "lastUpdateTime": "2026-11-02T09:14:07.12Z"
+    },
+    {
+      "id": "7d2e9b40-6a1f-4f0d-8c55-91b2e4f6a3c2",
+      "name": "Plat form",
+      "state": "wellFormed",
+      "visibility": "private",
+      "revision": 388,
+      "lastUpdateTime": "2026-10-21T16:40:51.3Z",
+      "url": ""
+    }
+  ]
+}

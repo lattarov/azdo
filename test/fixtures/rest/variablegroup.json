@@ -1,0 +1,29 @@
+{
+  "variables": {
+    "API_URL": {
+      "value": "https://api.contoso.example"
+    },
+    "API_KEY": {
+      "value": null,
+      "isSecret": true
+    }
+  },
+  "id": 3,
+  "type": "Vsts",
+  "name": "payments-prod",
+  "description": "Production settings",
+  "createdBy": {
+    "displayName": "Ana Silva",
+    "uniqueName": "ana@contoso.example",
+    "id": "a0000000-0000-0000-0000-000000000001",
+    "url": "https://dev.azure.com/contoso/_apis/Identities/1"
+  },
+  "createdOn": "2026-10-01T09:00:00Z",
+  "modifiedBy": {
+    "displayName": "Ben Okafor",
+    "uniqueName": "ben@contoso.example",
+    "id": "b0000000-0000-0000-0000-000000000002",
+    "url": "https://dev.azure.com/contoso/_apis/Identities/2"
+  },
+  "modifiedOn": "2026-11-20T09:00:00Z"
+}

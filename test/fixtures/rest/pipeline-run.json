@@ -1,0 +1,18 @@
+{
+  "_links": {
+    "web": {
+      "href": "https://dev.azure.com/contoso/0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01/_build/results?buildId=345"
+    }
+  },
+  "templateParameters": {
+    "env": "dev"
+  },
+  "pipeline": {
+    "id": 12,
+    "name": "api-ci"
+  },
+  "state": "inProgress",
+  "createdDate": "2026-12-12T18:00:00Z",
+  "id": 345,
+  "name": "20261212.3"
+}

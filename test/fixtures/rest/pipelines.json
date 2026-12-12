@@ -1,0 +1,20 @@
+{
+  "count": 1,
+  "value": [
+    {
+      "_links": {
+        "self": {
+          "href": "https://dev.azure.com/contoso/0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01/_apis/pipelines/12?revision=4"
+        },
+        "web": {
+          "href": "https://dev.azure.com/contoso/0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01/_build/definition?definitionId=12"
+        }
+      },
+      "url": "https://dev.azure.com/contoso/0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01/_apis/pipelines/12?revision=4",
+      "id": 12,
+      "revision": 4,
+      "name": "api-ci",
+      "folder": "\\services"
+    }
+  ]
+}

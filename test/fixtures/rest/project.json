@@ -1,0 +1,12 @@
+{
+  "id": "0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01",
+  "name": "Payments",
+  "url": "https://dev.azure.com/contoso/_apis/projects/0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01",
+  "state": "wellFormed",
+  "visibility": "private",
+  "defaultTeam": {
+    "id": "5a1d0c3e-7f42-4b8a-9c11-2e6f8d4b7a90",
+    "name": "Payments Team",
+    "url": ""
+  }
+}

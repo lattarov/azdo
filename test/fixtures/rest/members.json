@@ -1,0 +1,22 @@
+{
+  "count": 2,
+  "value": [
+    {
+      "isTeamAdmin": true,
+      "identity": {
+        "displayName": "Ana Silva",
+        "uniqueName": "ana@contoso.example",
+        "id": "a0000000-0000-0000-0000-000000000001",
+        "url": "https://dev.azure.com/contoso/_apis/Identities/1"
+      }
+    },
+    {
+      "identity": {
+        "displayName": "Ben Okafor",
+        "uniqueName": "ben@contoso.example",
+        "id": "b0000000-0000-0000-0000-000000000002",
+        "url": "https://dev.azure.com/contoso/_apis/Identities/2"
+      }
+    }
+  ]
+}

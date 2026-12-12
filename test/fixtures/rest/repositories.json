@@ -1,0 +1,22 @@
+{
+  "count": 1,
+  "value": [
+    {
+      "id": "c3b1f0aa-1d52-4d0e-8a77-6f2b9e5c4d10",
+      "name": "pay api",
+      "url": "https://dev.azure.com/contoso/0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01/_apis/git/repositories/c3b1f0aa-1d52-4d0e-8a77-6f2b9e5c4d10",
+      "project": {
+        "id": "0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01",
+        "name": "Payments",
+        "url": "https://dev.azure.com/contoso/_apis/projects/0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01",
+        "state": "wellFormed"
+      },
+      "defaultBranch": "refs/heads/main",
+      "size": 1024,
+      "remoteUrl": "https://contoso@dev.azure.com/contoso/Payments/_git/pay%20api",
+      "sshUrl": "git@ssh.dev.azure.com:v3/contoso/Payments/pay%20api",
+      "webUrl": "https://dev.azure.com/contoso/Payments/_git/pay%20api",
+      "isDisabled": false
+    }
+  ]
+}

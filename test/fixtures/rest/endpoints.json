@@ -1,0 +1,29 @@
+{
+  "count": 1,
+  "value": [
+    {
+      "data": {},
+      "id": "5f4e3d2c-1b0a-4998-8776-655443322110",
+      "name": "azure-prod",
+      "type": "azurerm",
+      "url": "https://management.azure.com/",
+      "createdBy": {
+        "displayName": "Ana Silva",
+        "uniqueName": "ana@contoso.example",
+        "id": "a0000000-0000-0000-0000-000000000001",
+        "url": "https://dev.azure.com/contoso/_apis/Identities/1"
+      },
+      "description": "",
+      "authorization": {
+        "scheme": "ServicePrincipal",
+        "parameters": {
+          "tenantid": "11111111-1111-1111-1111-111111111111",
+          "serviceprincipalkey": null
+        }
+      },
+      "isShared": false,
+      "isReady": true,
+      "owner": "library"
+    }
+  ]
+}

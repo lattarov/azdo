@@ -1,0 +1,61 @@
+{
+  "count": 2,
+  "value": [
+    {
+      "id": 345,
+      "buildNumber": "20261212.3",
+      "status": "inProgress",
+      "queueTime": "2026-12-12T18:00:00.1234567Z",
+      "startTime": "2026-12-12T18:00:05.1234567Z",
+      "definition": {
+        "id": 12,
+        "name": "api-ci"
+      },
+      "project": {
+        "id": "0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01",
+        "name": "Payments"
+      },
+      "sourceBranch": "refs/heads/main",
+      "sourceVersion": "9f1c2d3e4b5a69788796a5b4c3d2e1f001122334",
+      "reason": "manual",
+      "requestedFor": {
+        "displayName": "Ana Silva",
+        "uniqueName": "ana@contoso.example",
+        "id": "a0000000-0000-0000-0000-000000000001",
+        "url": "https://dev.azure.com/contoso/_apis/Identities/1"
+      },
+      "templateParameters": {
+        "env": "dev"
+      }
+    },
+    {
+      "id": 344,
+      "buildNumber": "20261212.2",
+      "status": "completed",
+      "queueTime": "2026-12-12T18:00:00.1234567Z",
+      "startTime": "2026-12-12T18:00:05.1234567Z",
+      "definition": {
+        "id": 12,
+        "name": "api-ci"
+      },
+      "project": {
+        "id": "0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01",
+        "name": "Payments"
+      },
+      "sourceBranch": "refs/heads/main",
+      "sourceVersion": "9f1c2d3e4b5a69788796a5b4c3d2e1f001122334",
+      "reason": "manual",
+      "requestedFor": {
+        "displayName": "Ana Silva",
+        "uniqueName": "ana@contoso.example",
+        "id": "a0000000-0000-0000-0000-000000000001",
+        "url": "https://dev.azure.com/contoso/_apis/Identities/1"
+      },
+      "templateParameters": {
+        "env": "dev"
+      },
+      "result": "succeeded",
+      "finishTime": "2026-12-12T18:02:35.5Z"
+    }
+  ]
+}

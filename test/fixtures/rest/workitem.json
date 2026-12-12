@@ -1,0 +1,47 @@
+{
+  "id": 101,
+  "rev": 7,
+  "fields": {
+    "System.Id": 101,
+    "System.TeamProject": "Payments",
+    "System.IterationPath": "Payments\\Sprint 12",
+    "System.WorkItemType": "Bug",
+    "System.State": "Active",
+    "System.ChangedDate": "2026-12-10T08:30:00.12Z",
+    "System.Title": "Refund fails for <List<String>> carts",
+    "System.AssignedTo": {
+      "displayName": "Ana Silva",
+      "uniqueName": "ana@contoso.example",
+      "id": "a0000000-0000-0000-0000-000000000001",
+      "url": "https://dev.azure.com/contoso/_apis/Identities/1"
+    },
+    "System.AreaPath": "Payments",
+    "System.Reason": "Approved",
+    "System.Tags": "refund; regression",
+    "System.CreatedDate": "2026-12-01T10:00:00Z",
+    "System.Description": "<div>Steps in the <b>portal</b></div>",
+    "Microsoft.VSTS.TCM.ReproSteps": "<p>Open a refund</p>"
+  },
+  "url": "https://dev.azure.com/contoso/_apis/wit/workItems/101",
+  "relations": [
+    {
+      "rel": "System.LinkTypes.Hierarchy-Reverse",
+      "url": "https://dev.azure.com/contoso/0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01/_apis/wit/workItems/90",
+      "attributes": {
+        "name": "Parent"
+      }
+    },
+    {
+      "rel": "ArtifactLink",
+      "url": "vstfs:///Git/PullRequestId/x%2F42",
+      "attributes": {
+        "name": "Pull Request"
+      }
+    }
+  ],
+  "_links": {
+    "html": {
+      "href": "https://dev.azure.com/contoso/0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01/_workitems/edit/101"
+    }
+  }
+}

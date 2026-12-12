@@ -1,0 +1,15 @@
+{
+  "values": [
+    {
+      "id": "a589a806-bf11-4d4f-a031-c19813331553",
+      "name": "Sprint 12",
+      "path": "Payments\\Sprint 12",
+      "attributes": {
+        "startDate": "2026-12-07T00:00:00Z",
+        "finishDate": "2026-12-18T00:00:00Z",
+        "timeFrame": "current"
+      },
+      "url": "https://dev.azure.com/contoso/0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01/5a1d0c3e-7f42-4b8a-9c11-2e6f8d4b7a90/_apis/work/teamsettings/iterations/a589a806-bf11-4d4f-a031-c19813331553"
+    }
+  ]
+}

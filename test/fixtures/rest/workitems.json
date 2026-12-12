@@ -1,0 +1,40 @@
+{
+  "count": 3,
+  "value": [
+    {
+      "id": 101,
+      "rev": 7,
+      "fields": {
+        "System.Id": 101,
+        "System.TeamProject": "Payments",
+        "System.IterationPath": "Payments\\Sprint 12",
+        "System.WorkItemType": "Bug",
+        "System.State": "Active",
+        "System.ChangedDate": "2026-12-10T08:30:00.12Z",
+        "System.Title": "Refund fails for <List<String>> carts",
+        "System.AssignedTo": {
+          "displayName": "Ana Silva",
+          "uniqueName": "ana@contoso.example",
+          "id": "a0000000-0000-0000-0000-000000000001",
+          "url": "https://dev.azure.com/contoso/_apis/Identities/1"
+        }
+      },
+      "url": "https://dev.azure.com/contoso/_apis/wit/workItems/101"
+    },
+    null,
+    {
+      "id": 102,
+      "rev": 3,
+      "fields": {
+        "System.Id": 102,
+        "System.TeamProject": "Payments",
+        "System.IterationPath": "Payments\\Sprint 12",
+        "System.WorkItemType": "User Story",
+        "System.State": "New",
+        "System.ChangedDate": "2026-12-10T08:30:00.12Z",
+        "System.Title": "Pay by card"
+      },
+      "url": "https://dev.azure.com/contoso/_apis/wit/workItems/102"
+    }
+  ]
+}

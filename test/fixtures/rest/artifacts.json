@@ -1,0 +1,19 @@
+{
+  "count": 1,
+  "value": [
+    {
+      "id": 1,
+      "name": "drop",
+      "source": "j1",
+      "resource": {
+        "type": "PipelineArtifact",
+        "data": "",
+        "properties": {
+          "artifactsize": "2048"
+        },
+        "url": "https://dev.azure.com/contoso/0f6c1a52-2b9e-4c1e-9a43-3c1d5a7e8b01/_apis/build/builds/345/artifacts?artifactName=drop",
+        "downloadUrl": "https://artprodcus3.artifacts.visualstudio.com/x/content?format=zip"
+      }
+    }
+  ]
+}
